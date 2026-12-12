@@ -2,9 +2,10 @@
 
 # Parosh Biswas
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDAE&center=true&vCenter=true&width=550&lines=Web+Application+Penetration+Tester;Bug+Bounty+Hunter;Application+Security;Security+Tool+Developer)](https://cypher-21.github.io/Portfolio/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDAE&center=true&vCenter=true&width=550&lines=Web+Application+Penetration+Tester;Bug+Bounty+Hunter;Application+Security;Security+Tool+Developer;Founder+of+RootSec.in)](https://cypher-21.github.io/Portfolio/)
 
 <p align="center">
+  <a href="https://rootsec.in/"><img src="https://img.shields.io/badge/RootSec.in-111111?style=flat-square&logo=google-chrome&logoColor=white" alt="RootSec" /></a>&nbsp;
   <a href="https://cypher-21.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>&nbsp;
   <a href="https://cypher-21.github.io/Portfolio/assets/Parosh-Biswas.pdf"><img src="https://img.shields.io/badge/Resume-374151?style=flat-square" alt="Resume PDF" /></a>&nbsp;
   <a href="https://linkedin.com/in/parosh-sec"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
@@ -21,6 +22,8 @@
 ### `>_ whoami`
 
 I'm Parosh, a computer science student in Surat, India. I test web applications, hunt for bugs and build tools I use during security reviews.
+
+I founded [RootSec](https://rootsec.in/), where I share CTF walkthroughs, web security write-ups and study notes.
 
 I'm especially interested in authentication, access control and business logic. One question I keep coming back to during an audit is whether two people using the same feature should be able to see the same data.
 
