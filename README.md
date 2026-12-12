@@ -2,10 +2,11 @@
 
 # Parosh Biswas
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDAE&center=true&vCenter=true&width=550&lines=Web+Application+Penetration+Tester;Bug+Bounty+Hunter;Offensive+Security+Tooling;Founder+of+RootSec.in)](https://rootsec.in)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDAE&center=true&vCenter=true&width=550&lines=Web+Application+Penetration+Tester;Bug+Bounty+Hunter;Application+Security;Security+Tool+Developer)](https://cypher-21.github.io/Portfolio/)
 
 <p align="center">
-  <a href="https://rootsec.in/"><img src="https://img.shields.io/badge/RootSec.in-111111?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>&nbsp;
+  <a href="https://cypher-21.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://cypher-21.github.io/Portfolio/assets/Parosh-Biswas.pdf"><img src="https://img.shields.io/badge/Resume-374151?style=flat-square" alt="Resume PDF" /></a>&nbsp;
   <a href="https://linkedin.com/in/parosh-sec"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
   <a href="https://github.com/cypher-21"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;
   <a href="https://profile.hackthebox.com/profile/01a0616f-07c2-70f9-9269-6fb4e9bcfb3c"><img src="https://img.shields.io/badge/HackTheBox-Profile-11cc11?style=flat-square&logo=hackthebox&logoColor=white" alt="HackTheBox" /></a>&nbsp;
@@ -19,55 +20,48 @@
 
 ### `>_ whoami`
 
-Computer Science undergraduate specializing in **web application security**, **offensive tooling**, and **vulnerability research**. Founder of **[RootSec.in](https://rootsec.in)**.
+I'm Parosh, a computer science student in Surat, India. I test web applications, hunt for bugs and build tools I use during security reviews.
 
-* **Focus Areas:** Authentication & SSO Bypasses, Business Logic Flaws, IDOR, SSRF, API Security, and Custom Exploitation Automation.
-* **Current Status:** Open to Web Application Penetration Testing & AppSec internship / entry-level roles, and bug bounty collaboration.
+I'm especially interested in authentication, access control and business logic. One question I keep coming back to during an audit is whether two people using the same feature should be able to see the same data.
 
----
-
-### `>_ FLAGSHIP_OFFENSIVE_TOOLING`
-
-* #### **[CrawlerX](https://github.com/cypher-21/CrawlerX)**
-  *Browser-native runtime intelligence engine.* Intercepts live authenticated traffic, dynamic API routes, and in-memory secrets that static scanners miss.
-
-* #### **[JsIntel](https://github.com/cypher-21/JsIntel)**
-  *CLI JavaScript reconnaissance engine for bug hunters.* Automates AST parsing and regex extraction across client-side bundles to map hidden endpoints, parameters, and leaked tokens.
-
-* #### **[LFI-RFI_TO_SHELL](https://github.com/cypher-21/LFI-RFI_TO_SHELL)**
-  *Automated file inclusion exploitation framework.* Fingerprints server stacks, tests 19 distinct exploitation primitives, and weaponizes payloads to deliver interactive shells.
+I'm graduating in May 2027 and looking for **web application penetration testing and AppSec internships or entry-level roles**.
 
 ---
 
-### `>_ RESEARCH_&_AUTOMATION`
+### `>_ FEATURED_PROJECTS`
 
-* **[CVE-2026-23520 PoC](https://github.com/cypher-21/CVE-2026-23520)** - Custom RCE exploit execution script developed during a Hack The Box engagement targeting Arcane's updater service. *(PoC implementation; not original CVE discovery)*
-* **[HybridReconX](https://github.com/cypher-21/HybridReconX)** - Docker-based automated reconnaissance pipeline for target attack surface discovery.
-* **[SentinelX](https://github.com/cypher-21/SentinelX)** - Local LLM-assisted pentesting launcher with automated tool execution and payload drawers.
+* #### [VEXAR Professional](https://github.com/cypher-21/Vexar-Professional)
+  I built this desktop HTTP proxy to keep requests, responses and notes together during an audit. I can compare a modified request with the original and come back to the exact exchange when writing a report. [Releases](https://github.com/cypher-21/Vexar-Professional/releases)
+
+* #### [KeySec](https://github.com/cypher-21/Keysec)
+  A browser-based workbench for hashing, encryption, encoding and file analysis. Its 317 tools run locally. The recipe builder lets me chain steps without copying data between sites. [Open KeySec](https://keysec.in/)
+
+* #### [SafeClick](https://github.com/cypher-21/SafeClick)
+  A Chrome extension that checks for misspelled brand names, lookalike characters in domains and suspicious login forms. [Chrome Web Store](https://chromewebstore.google.com/detail/safeclick-website-trust-s/geambhbmldjldilgfjdepieenlpdlilk)
 
 <details>
-<summary><b>View Security Utilities & Reference Repositories</b></summary>
-<br>
+<summary><b>More projects and lab work</b></summary>
 
-* **[SafeClick](https://github.com/cypher-21/SafeClick)** - Real-time browser extension for phishing threat detection, credential defense, and domain trust scoring.
-* **[stegoLSB](https://github.com/cypher-21/stegoLSB)** - Steganography utility for encoding hidden data payloads inside image and audio media via LSB manipulation.
-* **[Keyora](https://github.com/cypher-21/Keyora)** - Cryptography and text utility toolkit for rapid hashing, cipher analysis, and payload encoding.
-* **[PentestOS](https://github.com/cypher-21/PentestOS)** - Searchable command templates and pentesting checklists for authorized labs and CTFs.
+* [HybridReconX](https://github.com/cypher-21/HybridReconX) — A Docker environment for authorized security assessments.
+* [stegoLSB](https://github.com/cypher-21/stegoLSB) — A Python project exploring how images and audio files store data.
+* [Switchplate](https://github.com/cypher-21/Switchplate) — A Linux desktop interface for reviewing coding agent requests.
+* [CVE-2026-23520](https://github.com/cypher-21/CVE-2026-23520) — A Hack The Box lab reproduction of a previously disclosed issue. I did not discover the original CVE.
+
+[All repositories](https://github.com/cypher-21?tab=repositories)
 
 </details>
 
 ---
 
-### `>_ TECHNICAL_ARSENAL`
+### `>_ TOOLS_AND_SKILLS`
 
-* **Offensive Security:** Burp Suite Pro, Nmap, SQLmap, OWASP ZAP, Metasploit, Wireshark, Gobuster, Ffuf
-* **Target Vectors:** OWASP Top 10, Auth/SSO Flaws, IDOR, SSRF, SQLi, XSS, CSRF, File Inclusion, API Security
-* **Languages & Scripting:** Python, Bash, JavaScript, PHP, SQL, C++, Go
-* **Platforms & Infra:** Kali Linux, Ubuntu, Docker, Git, Windows
+* **Security testing** — Burp Suite, OWASP ZAP, Wireshark, Nmap
+* **Programming** — Python, JavaScript, TypeScript, Bash, SQL, PHP, C++
+* **Development** — Linux, Docker, Git, React, Next.js
 
 ---
 
-### `>_ VERIFIED_PRACTICE_&_LABS`
+### `>_ PRACTICE_AND_LABS`
 
 <p align="center">
   <a href="https://tryhackme.com/p/rootcypher">
@@ -75,10 +69,9 @@ Computer Science undergraduate specializing in **web application security**, **o
   </a>
 </p>
 
-* **[Hack The Box](https://profile.hackthebox.com/profile/01a0616f-07c2-70f9-9269-6fb4e9bcfb3c)** - Active machine exploitation, privilege escalation, and network pivoting.
-* **[TryHackMe](https://tryhackme.com/p/rootcypher)** - Hands-on labs and offensive security paths (`@rootcypher`).
-* **PortSwigger Web Security Academy** - Methodical exploitation across server-side and client-side vulnerability labs.
-* **[RootSec](https://rootsec.in)** - Publishing technical write-ups, methodology notes, and offensive research at [rootsec.in](https://rootsec.in).
+* [Hack The Box](https://profile.hackthebox.com/profile/01a0616f-07c2-70f9-9269-6fb4e9bcfb3c) — Web application and Linux labs.
+* [TryHackMe](https://tryhackme.com/p/rootcypher) — Security learning paths and CTFs as `rootcypher`.
+* [PortSwigger Web Security Academy](https://portswigger.net/web-security) — Authentication, access control and business logic labs.
 
 ---
 
